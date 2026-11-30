@@ -1,10 +1,10 @@
 <div allign="center">
 
-# Heyy I'm Krishan 😣
+# 🔥 Tech Enthusiast • Coder by Passion ⚡
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Passion](https://img.shields.io/badge/Coder_By-Passion-FF2E63?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Demo](https://img.shields.io/badge/Demo-Repo-00BBF9?style=for-the-badge&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Building-00F5D4?style=for-the-badge&logo=rocket&logoColor=black)
 
 > 💡 *"Code. Build. Repeat."* ⚡
 
